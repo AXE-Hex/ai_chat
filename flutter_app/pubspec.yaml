@@ -1,0 +1,26 @@
+name: ai_chat
+description: Local desktop client for Qwen and future local LLMs.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.1.0
+  go_router: ^17.2.3
+  http: ^1.6.0
+  flutter_markdown: ^0.7.7+1
+  flutter_highlight: ^0.7.0
+  highlight: ^0.7.0
+  shared_preferences: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
